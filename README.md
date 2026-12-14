@@ -1,4 +1,4 @@
-# Bank Management System (OOP)
+# 🖥️ Bank Management System (OOP)
 
 A console-based Bank Management System developed using **C++** and **Object-Oriented Programming (OOP)** principles.
 

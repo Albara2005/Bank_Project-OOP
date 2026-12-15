@@ -1,134 +1,31 @@
-# 🖥️ Bank Management System (OOP)
+# Bank Management System (OOP)
 
-A console-based Bank Management System developed using **C++** and **Object-Oriented Programming (OOP)** principles.
+A Windows console bank management system written in C++20. It demonstrates client and user management, banking transactions, currency conversion, and text-file persistence.
 
-The project simulates basic banking operations and provides functionality for managing bank clients, user accounts, financial transactions, and currency exchange.
+## Download and run
 
----
+1. Download the repository as a ZIP and extract the archive.
+2. Open `OOP Bank Project.sln` from the extracted repository root.
+3. Use Visual Studio 2022 with the **Desktop development with C++** workload and the Windows 10/11 SDK installed.
+4. Select **x64** and **Debug** or **Release**, then choose **Build > Build Solution**.
+5. Start the `OOP Bank Project` target with **Debug > Start Without Debugging** (Ctrl+F5).
 
-## Features
+The solution and project files are both in the repository root, so the solution opens correctly from the extracted ZIP. The project uses the Visual Studio v143 toolset and C++20. No separate libraries or package downloads are required.
 
-### Client Management
-- Add new clients.
-- Update client information.
-- Delete existing clients.
-- Search for clients.
-- Display all registered clients.
+## Repository layout
 
-### Banking Operations
-- Deposit money.
-- Withdraw money.
-- Transfer money between accounts.
-- View transaction history.
-- Display total balances.
+- `OOP Bank Project.sln` — Visual Studio solution.
+- `OOP Bank Project.vcxproj` — C++ console application project.
+- `OOP Bank Project.cpp`, `clsUpdateClientScreen.cpp` — application source files.
+- `*.h` — application classes and screens.
+- `Clients.txt`, `Currencies.txt`, `Users.txt`, `LoginRegister.txt`, `TransfareRegister.txt` — text-file data used by the application.
 
-### User Management
-- User authentication and login system.
-- Add, update, and delete users.
-- Manage user permissions.
-- View user lists.
-- Track login activity.
+Keep the text data files beside the project when running so relative file paths resolve. The application may update these files as you use it. Make a backup before experimenting with the sample data.
 
-### Currency Exchange
-- View available currencies.
-- Search for currencies.
-- Update currency exchange rates.
-- Calculate currency conversions.
+## Notes
 
----
-
-## Technologies Used
-
-- **Programming Language:** C++ (C++17)
-- **Programming Paradigm:** Object-Oriented Programming (OOP)
-- **Data Storage:** Text Files (File Handling)
-- **Development Environment:** Microsoft Visual Studio
-
----
-
-## Project Structure
-
-The project is organized into multiple header files, with each class responsible for a specific part of the system. Screens (UI) are kept separate from the classes that handle data.
-
-- `Global.h` – Global variables (e.g., the current logged-in user).
-- `clsPerson.h` – Base person class.
-- `clsBankClient.h` – Bank client management.
-- `clsUser.h` – User management and authentication.
-- `clsCurrency.h` – Currency management.
-- `clsScreen.h` – Common screen functionality.
-- `clsTransactionsScreen.h` – Banking transactions.
-- `clsInputValidate.h` – Input validation.
-- `clsString.h` – String helper functions.
-- `clsDate.h` – Date-related operations.
-- `clsUtil.h` – Utility functions.
-
----
-
-## Data Storage
-
-The application uses text files to store and retrieve information, including:
-
-- Clients
-- Users
-- Login records
-- Currency information
-- Transfer records
-
----
-
-## How to Run
-
-1. Clone the repository:
-
-```
-git clone https://github.com/Albara2005/Bank_Project-OOP.git
-```
-
-2. Open `OOP Bank Project.sln` using Microsoft Visual Studio.
-3. Set the language standard to **C++17**
-   (Project → Properties → C/C++ → Language → C++ Language Standard).
-4. Build the solution.
-5. Run the application.
-
-### Default Login
-
-```
-Username: <your admin username>
-Password: <your admin password>
-```
-
----
-
-## Screenshots
-
-<!-- Add screenshots here: login screen, main menu, transactions screen -->
-
----
-
-## Learning Objectives
-
-This project demonstrates practical implementation of:
-
-- Object-Oriented Programming concepts.
-- Classes and Objects.
-- Encapsulation and Inheritance.
-- File Handling.
-- Code Organization and Reusability.
-- Basic Banking Operations and Business Logic.
-
----
-
-## Limitations & Future Plans
-
-- Data is stored in text files, so the whole file is rewritten when a record is updated.
-- Password encryption is a simple character shift, not real security.
-- Planned: migrate the project to **C#** with a real database (SQL Server or SQLite).
-
----
+This is an educational sample, not banking software. It stores data in plain text and the password obfuscation is not secure. Do not use real customer, account, or password data.
 
 ## Author
 
-**Albaraa Gharaibeh**
-GitHub: [@Albara2005](https://github.com/Albara2005)
-
-This project was developed as a practical application of C++ and Object-Oriented Programming concepts.
+Albaraa Gharaibeh — [@Albara2005](https://github.com/Albara2005)
